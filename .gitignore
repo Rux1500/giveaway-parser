@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Node / Vite / Next
+node_modules/
+.next/
+.turbo/
+dist/
+build/
+*.tsbuildinfo
+
+# Env / secrets — .env.example IS tracked
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Local data
+data/
+*.sqlite
+*.sqlite3
+*.db
+*.session
+*.session-journal
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Cascade / local agent scratchpads
+.cascade-tmp/
+.cascade/
