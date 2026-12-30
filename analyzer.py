@@ -13,6 +13,7 @@ from telethon.tl.types import (
 
 import config
 import rates as rates_module
+from participant_counts import parse_participant_count
 
 
 def stars_to_rub(stars_count):
@@ -599,11 +600,7 @@ def extract_participants_count(msg):
         channels = getattr(media, "channels", [])
         return len(channels) if channels else 0
 
-    text = msg.text or ""
-    m = re.search(r"(\d+)\s*(канал|подпис|участн|человек)", text, re.IGNORECASE)
-    if m:
-        return int(m.group(1))
-    return 0
+    return parse_participant_count(msg.text)
 
 
 def is_similar_text(text1, text2, threshold=0.85):

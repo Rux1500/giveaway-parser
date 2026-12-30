@@ -82,3 +82,9 @@ Production deployment uses a private Telegram session not tracked here. The repo
 ## License
 
 MIT.
+
+## Isolated example and regression checks
+
+Text counts accept ungrouped digits or exact thousands groups with ordinary, no-break, or narrow no-break spaces. The Telegram-native media path is unchanged. Parser tests use only the Python standard library; no login, session, or service access is needed.
+
+Run `python -m unittest discover -s tests -v` from the repository root.
